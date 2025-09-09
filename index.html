@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🍌 Gyu Banana Craft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+  }
+}
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&display=swap');
+
+  body {
+    background-color: #020617; /* A very dark blue, almost black */
+    background-image:
+      /* Star field SVG */
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cg fill='%23fff' fill-opacity='0.2'%3E%3Ccircle cx='100' cy='100' r='1'/%3E%3Ccircle cx='300' cy='300' r='1'/%3E%3Ccircle cx='200' cy='50' r='1'/%3E%3Ccircle cx='50' cy='200' r='1'/%3E%3Ccircle cx='350' cy='150' r='1'/%3E%3Ccircle cx='150' cy='350' r='1'/%3E%3Ccircle cx='250' cy='250' r='1'/%3E%3C/g%3E%3C/svg%3E"),
+      /* Nebulae using radial gradients */
+      radial-gradient(circle at 20% 20%, rgba(147, 51, 234, 0.1), transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(37, 99, 235, 0.1), transparent 40%);
+    background-attachment: fixed;
+    font-family: 'Exo 2', sans-serif;
+  }
+
+  .font-space {
+    font-family: 'Exo 2', sans-serif;
+    letter-spacing: 1px;
+    font-weight: 700;
+  }
+
+  .panel-space {
+    background-color: rgba(17, 24, 39, 0.6); /* gray-900 with opacity */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  }
+  
+  .heptagon-button {
+    clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  }
+
+</style>
+</head>
+  <body class="text-gray-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
